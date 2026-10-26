@@ -63,6 +63,16 @@ const ModalContent = ({ isOpen, onClose, status, setStatus, handleSubmit }: {
                                     </motion.div>
                                 ) : (
                                     <form onSubmit={handleSubmit} className="space-y-6">
+                                        {/* Campo trampa anti-spam: oculto para personas, los bots lo llenan y se descartan */}
+                                        <input
+                                            name="website"
+                                            type="text"
+                                            tabIndex={-1}
+                                            autoComplete="off"
+                                            aria-hidden="true"
+                                            className="absolute left-[-9999px] h-0 w-0 opacity-0"
+                                        />
+
                                         <div className="space-y-2">
                                             <label className="text-sm font-medium text-zinc-300 flex items-center gap-2">
                                                 <User size={16} /> Nombre
@@ -136,14 +146,16 @@ export const ContactModal = ({ triggerStyle = 'button' }: { triggerStyle?: 'butt
         setStatus('sending');
 
         const form = e.currentTarget;
-        const formData = new FormData(form);
+        // Convierte los campos del formulario (name, email, message, website) en un objeto
+        const datos = Object.fromEntries(new FormData(form).entries());
 
         try {
-            const response = await fetch('https://formspree.io/f/mlgdkdqy', {
+            // El mensaje va a la función /api/contacto (api/contacto.js), que lo entrega por Telegram
+            const response = await fetch('/api/contacto', {
                 method: 'POST',
-                body: formData,
+                body: JSON.stringify(datos),
                 headers: {
-                    'Accept': 'application/json'
+                    'Content-Type': 'application/json'
                 }
             });
 
