@@ -17,7 +17,7 @@ export const Experience = () => {
   const timeline: TimelineItem[] = [
     {
       year: "2024 - Presente",
-      title: "Ingeniería de Software & Soluciones de IA",
+      title: "Ingeniería de Software & Soluciones con IA",
       subtitle: "Desarrollo Freelance & Proyectos Corporativos",
       description: "Diseño y despliegue de plataformas web de alta velocidad y aplicaciones a medida. Creador de Buscador SECOP (buscadorsecop.com), más de 5.400 clics y 234.000 impresiones en Google en 12 meses, con posición media 7,1. Desarrollo de automatizaciones y herramientas de datos.",
       skills: ["Astro / React / Django", "Python / Flask", "SEO & Performance", "Vite / Node.js"],
