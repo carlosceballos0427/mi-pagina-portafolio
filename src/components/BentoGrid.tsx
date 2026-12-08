@@ -33,7 +33,7 @@ export const BentoGrid = () => {
 
   // Stack tools
   const techStack = [
-    { name: "IA & Backend", icon: <Cpu className="w-4 h-4 text-cyan-400" />, items: ["Python", "Flask", "Django REST", "OpenAI API", "SQLite", "SQL Server"] },
+    { name: "IA & Backend", icon: <Cpu className="w-4 h-4 text-cyan-400" />, items: ["Python", "Flask", "Django REST", "Desarrollo asistido por IA", "SQLite", "SQL Server"] },
     { name: "Frontend & UI", icon: <Code2 className="w-4 h-4 text-indigo-400" />, items: ["Astro", "React", "TypeScript", "Tailwind CSS", "Angular", "Vite"] },
     { name: "Data & BI", icon: <Database className="w-4 h-4 text-emerald-400" />, items: ["Power BI", "Excel Avanzado", "ETL", "Modelado SQL", "Analítica Financiera"] }
   ];
@@ -59,7 +59,7 @@ export const BentoGrid = () => {
               Optimización, Datos e Inteligencia Artificial
             </h3>
             <p className="text-sm md:text-base text-zinc-400 leading-relaxed max-w-xl">
-              Como Ingeniero Industrial y Especialista en BI, veo el software no solo como código, sino como un medio para eficientar operaciones. Desarrollo aplicaciones automatizadas con IA e interfaces analíticas robustas que resuelven problemas de negocio reales, desde el seguimiento presupuestal hasta la simplificación de compras estatales.
+              Como Ingeniero Industrial y Especialista en BI, veo el software no solo como código, sino como un medio para eficientar operaciones. Desarrollo con apoyo de IA aplicaciones automatizadas e interfaces analíticas robustas que resuelven problemas de negocio reales, desde el seguimiento presupuestal hasta la simplificación de compras estatales.
             </p>
           </div>
           
